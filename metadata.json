@@ -1,0 +1,6 @@
+{
+  "name": "Brand Builder",
+  "description": "Студія візуалізації продукту у різних рекламних форматах із візуальною узгодженістю на базі Nano-Banana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
